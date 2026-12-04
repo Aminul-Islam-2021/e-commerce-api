@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+Your controllers will simply specify a preset:
+
+js code:-----
+
+await ImageService.uploadSingle(file, "product");
+await ImageService.uploadMultiple(files, "banner");
+await ImageService.uploadSingle(file, "promotional");
+
+One uploaded image can generate multiple optimized Cloudinary assets.
+
